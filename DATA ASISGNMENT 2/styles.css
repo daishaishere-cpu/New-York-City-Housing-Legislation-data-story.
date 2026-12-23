@@ -1,0 +1,63 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+    margin: 0;
+    padding: 20px;
+    }
+
+main {
+    max-width: 900px;
+    margin: auto;
+}
+
+article {
+    max-width: 750px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+figure {
+    text-align: center;
+    margin: 20px auto;
+}
+
+figure img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+
+figcaption {
+    font-size: 13px;
+    color: #666666;
+    margin-top: 8px;
+}
+
+p {
+    font-size: 17px;
+   line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.map-container {
+    width: 100%;
+    margin: 25px auto;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 500px;
+    border: none;
+}
+
+.caption {
+    font-size: 14px;
+    color: #666666;
+}
